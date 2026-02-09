@@ -1,0 +1,57 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+*.egg
+
+# Virtual environments
+venv/
+.venv/
+ENV/
+env/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project specific - Large files and sensitive data
+models/
+outputs/
+docs/
+data_clean/
+*.db
+
+# Claude/AI config
+.claude/
+
+# Gemini config
+.gemini/
+
+# Agent workflows
+.agent/
+
+# Large data files
+*.csv
+*.parquet
+*.pkl
+*.pickle
+
+# Keep tracked data
+!data/*.jsonl
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Log files
+*.log
